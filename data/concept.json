@@ -1,0 +1,449 @@
+{
+  "concepts": [
+    {
+      "id": 1,
+      "label": "HTML",
+      "difficulty": 2,
+      "affinities": [0, 0, 0, 1, 1],
+      "icon": "html.png",
+      "x": 180,
+      "y": 320,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "MASTERED", "date": "2014-08-15" }
+      ]
+    },
+    {
+      "id": 2,
+      "label": "JavaScript",
+      "difficulty": 9,
+      "affinities": [0, 3, 1, 1, 2],
+      "icon": "javascript.png",
+      "x": 340,
+      "y": 280,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "UNDERSTOOD", "date": "2015-06-01" },
+        { "value": "MASTERED", "date": "2018-03-01" }
+      ]
+    },
+    {
+      "id": 3,
+      "label": "Github",
+      "difficulty": 6,
+      "affinities": [2, 0, 0, 0, 2],
+      "icon": "github.png",
+      "x": 180,
+      "y": 160,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-09-01" },
+        { "value": "MASTERED", "date": "2018-06-01" }
+      ]
+    },
+    {
+      "id": 4,
+      "label": "POO",
+      "difficulty": 6,
+      "affinities": [0, 0, 0, 0, 4],
+      "icon": "oop.png",
+      "x": 500,
+      "y": 480,
+      "states": [
+        { "value": "UNKNOWN", "date": "2012-09-01" },
+        { "value": "UNDERSTOOD", "date": "2014-06-01" },
+        { "value": "MASTERED", "date": "2016-06-01" }
+      ]
+    },
+    {
+      "id": 5,
+      "label": "PHP",
+      "difficulty": 5,
+      "affinities": [1, 0, 2, 0, 1],
+      "icon": "php.png",
+      "x": 340,
+      "y": 420,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "UNDERSTOOD", "date": "2015-08-01" }
+      ]
+    },
+    {
+      "id": 6,
+      "label": "Bootstrap",
+      "difficulty": 4,
+      "affinities": [0, 0, 0, 2, 1],
+      "icon": "bootstrap.png",
+      "x": 180,
+      "y": 440,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "MASTERED", "date": "2018-01-01" }
+      ]
+    },
+    {
+      "id": 7,
+      "label": "TypeScript",
+      "difficulty": 7,
+      "affinities": [0, 2, 0, 0, 2],
+      "icon": "typescript.png",
+      "x": 500,
+      "y": 180,
+      "states": [
+        { "value": "UNKNOWN", "date": "2023-03-01" },
+        { "value": "UNDERSTOOD", "date": "2023-06-01" },
+        { "value": "MASTERED", "date": "2024-01-01" }
+      ]
+    },
+    {
+      "id": 8,
+      "label": "Angular",
+      "difficulty": 9,
+      "affinities": [0, 2, 0, 2, 3],
+      "icon": "angular.png",
+      "x": 660,
+      "y": 200,
+      "states": [
+        { "value": "UNKNOWN", "date": "2023-03-01" },
+        { "value": "UNDERSTOOD", "date": "2023-06-01" },
+        { "value": "MASTERED", "date": "2024-11-01" }
+      ]
+    },
+    {
+      "id": 9,
+      "label": "Node.js",
+      "difficulty": 8,
+      "affinities": [0, 2, 2, 0, 1],
+      "icon": "node.png",
+      "x": 500,
+      "y": 320,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-01-01" },
+        { "value": "MASTERED", "date": "2019-06-01" }
+      ]
+    },
+    {
+      "id": 10,
+      "label": "Express",
+      "difficulty": 7,
+      "affinities": [0, 1, 3, 0, 1],
+      "icon": "express.png",
+      "x": 660,
+      "y": 340,
+      "states": [
+        { "value": "UNKNOWN", "date": "2024-01-01" },
+        { "value": "MASTERED", "date": "2024-11-01" }
+      ]
+    },
+    {
+      "id": 11,
+      "label": "REST APIs",
+      "difficulty": 7,
+      "affinities": [0, 1, 2, 1, 2],
+      "icon": "api.png",
+      "x": 820,
+      "y": 300,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-06-01" },
+        { "value": "MASTERED", "date": "2020-03-01" }
+      ]
+    },
+    {
+      "id": 12,
+      "label": "PostgreSQL",
+      "difficulty": 8,
+      "affinities": [4, 0, 2, 0, 0],
+      "icon": "postgres.png",
+      "x": 820,
+      "y": 460,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-09-01" },
+        { "value": "UNDERSTOOD", "date": "2019-06-01" },
+        { "value": "MASTERED", "date": "2021-06-01" }
+      ]
+    },
+    {
+      "id": 13,
+      "label": "MySQL",
+      "difficulty": 6,
+      "affinities": [3, 0, 2, 0, 0],
+      "icon": "mysql.png",
+      "x": 660,
+      "y": 480,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "MASTERED", "date": "2023-08-01" }
+      ]
+    },
+    {
+      "id": 14,
+      "label": "MongoDB",
+      "difficulty": 6,
+      "affinities": [1, 0, 3, 0, 1],
+      "icon": "mongodb.png",
+      "x": 820,
+      "y": 160,
+      "states": [
+        { "value": "UNKNOWN", "date": "2024-01-01" },
+        { "value": "MASTERED", "date": "2025-03-01" }
+      ]
+    },
+    {
+      "id": 15,
+      "label": "GOLD (Wynsure)",
+      "difficulty": 8,
+      "affinities": [3, 0, 0, 0, 1],
+      "icon": "gold.png",
+      "x": 340,
+      "y": 560,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-01-01" },
+        { "value": "UNDERSTOOD", "date": "2019-06-01" },
+        { "value": "MASTERED", "date": "2022-06-01" }
+      ]
+    },
+    {
+      "id": 16,
+      "label": "C# .NET",
+      "difficulty": 7,
+      "affinities": [1, 1, 0, 1, 2],
+      "icon": "csharp.png",
+      "x": 500,
+      "y": 620,
+      "states": [
+        { "value": "UNKNOWN", "date": "2023-03-01" },
+        { "value": "UNDERSTOOD", "date": "2023-08-01" }
+      ]
+    },
+    {
+      "id": 17,
+      "label": "MVC",
+      "difficulty": 5,
+      "affinities": [0, 0, 0, 0, 4],
+      "icon": "mvc.png",
+      "x": 340,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2015-06-01" },
+        { "value": "UNDERSTOOD", "date": "2018-06-01" },
+        { "value": "MASTERED", "date": "2020-06-01" }
+      ]
+    },
+    {
+      "id": 18,
+      "label": "CI/CD",
+      "difficulty": 4,
+      "affinities": [2, 1, 0, 0, 1],
+      "icon": "cicd.png",
+      "x": 660,
+      "y": 620,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-09-01" },
+        { "value": "UNDERSTOOD", "date": "2020-09-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 19,
+      "label": "Azure",
+      "difficulty": 6,
+      "affinities": [4, 0, 0, 0, 1],
+      "icon": "azure.png",
+      "x": 980,
+      "y": 200,
+      "states": [
+        { "value": "UNKNOWN", "date": "2023-03-01" },
+        { "value": "UNDERSTOOD", "date": "2023-08-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 20,
+      "label": "TDD",
+      "difficulty": 4,
+      "affinities": [1, 1, 0, 2, 0],
+      "icon": "tdd.png",
+      "x": 500,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-06-01" },
+        { "value": "MASTERED", "date": "2020-06-01" }
+      ]
+    },
+    {
+      "id": 21,
+      "label": "Agile & Scrum",
+      "difficulty": 5,
+      "affinities": [0, 0, 0, 1, 3],
+      "icon": "agile.png",
+      "x": 180,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-01-01" },
+        { "value": "MASTERED", "date": "2019-01-01" }
+      ]
+    },
+    {
+      "id": 22,
+      "label": "LLM & IA Générative",
+      "difficulty": 6,
+      "affinities": [0, 3, 0, 2, 2],
+      "icon": "ai.png",
+      "x": 980,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2024-01-01" },
+        { "value": "UNDERSTOOD", "date": "2024-06-01" },
+        { "value": "MASTERED", "date": "2025-06-01" }
+      ]
+    },
+    {
+      "id": 23,
+      "label": "Material UI",
+      "difficulty": 4,
+      "affinities": [0, 0, 0, 3, 1],
+      "icon": "material.png",
+      "x": 820,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2023-03-01" },
+        { "value": "MASTERED", "date": "2023-08-01" }
+      ]
+    },
+    {
+      "id": 24,
+      "label": "IIS",
+      "difficulty": 4,
+      "affinities": [4, 0, 0, 0, 0],
+      "icon": "iis.png",
+      "x": 980,
+      "y": 460,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-09-01" },
+        { "value": "UNDERSTOOD", "date": "2020-03-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 25,
+      "label": "Puppeteer",
+      "difficulty": 5,
+      "affinities": [0, 2, 1, 0, 1],
+      "icon": "puppeteer.png",
+      "x": 980,
+      "y": 340,
+      "states": [
+        { "value": "UNKNOWN", "date": "2024-06-01" },
+        { "value": "UNDERSTOOD", "date": "2025-01-01" }
+      ]
+    },
+    {
+      "id": 26,
+      "label": "React (notions)",
+      "difficulty": 4,
+      "affinities": [0, 1, 0, 2, 1],
+      "icon": "react.png",
+      "x": 660,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2024-01-01" },
+        { "value": "TOREVIEW", "date": "2025-01-01" }
+      ]
+    },
+    {
+      "id": 27,
+      "label": "Jira",
+      "difficulty": 5,
+      "affinities": [2, 0, 1, 0, 1],
+      "icon": "jira.png",
+      "x": 340,
+      "y": 700,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-06-01" },
+        { "value": "MASTERED", "date": "2019-09-01" }
+      ]
+    },
+    {
+      "id": 28,
+      "label": "Java",
+      "difficulty": 7,
+      "affinities": [1, 1, 0, 0, 2],
+      "icon": "java.png",
+      "x": 420,
+      "y": 540,
+      "states": [
+        { "value": "UNKNOWN", "date": "2012-09-01" },
+        { "value": "UNDERSTOOD", "date": "2014-06-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 29,
+      "label": "Load Balancing",
+      "difficulty": 4,
+      "affinities": [3, 0, 0, 0, 1],
+      "icon": "loadbalancing.png",
+      "x": 980,
+      "y": 540,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-09-01" },
+        { "value": "UNDERSTOOD", "date": "2020-03-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 30,
+      "label": "Jenkins",
+      "difficulty": 4,
+      "affinities": [3, 0, 0, 0, 0],
+      "icon": "jenkins.png",
+      "x": 780,
+      "y": 620,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-09-01" },
+        { "value": "UNDERSTOOD", "date": "2020-09-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 31,
+      "label": "Hexagonal Architecture",
+      "difficulty": 5,
+      "affinities": [0, 0, 0, 0, 4],
+      "icon": "hexagonal.png",
+      "x": 420,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2020-01-01" },
+        { "value": "UNDERSTOOD", "date": "2024-01-01" },
+        { "value": "TOREVIEW", "date": "2026-01-01" }
+      ]
+    },
+    {
+      "id": 32,
+      "label": "E2E Testing",
+      "difficulty": 4,
+      "affinities": [1, 0, 0, 2, 1],
+      "icon": "e2e.png",
+      "x": 580,
+      "y": 80,
+      "states": [
+        { "value": "UNKNOWN", "date": "2018-06-01" },
+        { "value": "UNDERSTOOD", "date": "2019-06-01" },
+        { "value": "MASTERED", "date": "2020-06-01" }
+      ]
+    },
+    {
+      "id": 33,
+      "label": "CSS",
+      "difficulty": 2,
+      "affinities": [0, 0, 0, 2, 1],
+      "icon": "css.png",
+      "x": 180,
+      "y": 400,
+      "states": [
+        { "value": "UNKNOWN", "date": "2014-06-01" },
+        { "value": "MASTERED", "date": "2014-08-15" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skill Tree</title>
+
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/graph.css">
+    <link rel="stylesheet" href="css/skilltree.css">
+
+</head>
+
+<body class="skilltree-page">
+
+    <header class="st-toolbar">
+        <span class="st-toolbar__title">Skill Tree</span>
+        <input type="search" id="st-search-filter" class="st-search" placeholder="Filtrer…" aria-label="Filtrer les concepts">
+        <select id="st-search" class="st-search-select" aria-label="Choisir un concept">
+            <option value="">— Choisir —</option>
+        </select>
+        <button type="button" id="st-add-concept" class="st-btn" hidden>+ Concept</button>
+        <button type="button" id="st-add-relation" class="st-btn" hidden>+ Relation</button>
+        <button type="button" id="st-delete-concept" class="st-btn" hidden>Delete</button>
+        <button type="button" id="st-save" class="st-btn st-btn--primary" hidden>Save</button>
+        <button type="button" id="st-export" class="st-btn" hidden>Export version</button>
+        <button type="button" id="st-import" class="st-btn" hidden>Import</button>
+        <span class="st-btn-aura-wrap" id="st-goto-aura-wrap">
+            <button type="button" id="st-goto-aura" class="st-btn st-btn--aura">Aura</button>
+        </span>
+        <input type="file" id="st-import-input" accept=".json,application/json" multiple hidden>
+    </header>
+
+    <p id="st-hint" class="st-file-hint hidden" role="status">
+        Mode file:// : données embarquées. Pour lire <code>data/*.json</code> : ouvre un terminal dans ce dossier, lance <code>npx serve .</code>, puis va sur <code>http://localhost:3000/SkillTree.html</code>.
+    </p>
+
+    <div id="graph" class="graph-host"></div>
+    <div id="modal" class="modal hidden" aria-hidden="true"></div>
+
+    <script src="js/Engine.js"></script>
+    <script src="js/DataBundle.js"></script>
+    <script src="js/Storage.js"></script>
+    <script src="js/Layout.js"></script>
+    <script src="js/Renderer.js"></script>
+    <script src="js/Modal.js"></script>
+    <script src="js/GraphInteraction.js"></script>
+    <script src="js/Navigation.js"></script>
+    <script src="js/SkillTree.js"></script>
+
+</body>
+
+</html>

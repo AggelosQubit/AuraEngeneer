@@ -1,0 +1,49 @@
+{
+  "elements": [
+    {
+      "id": "earth",
+      "name": "Earth",
+      "aspect": "Backend & infra — bases de données, serveurs, DevOps, stabilité système",
+      "colors": ["#8b6914", "#a3c586", "#6b5344", "#c4a574"],
+      "glowInner": "rgba(139, 105, 20, 0.22)",
+      "glowOuter": "rgba(60, 45, 15, 0.06)",
+      "motion": "fall"
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning",
+      "aspect": "Runtime & performance — JavaScript, TypeScript, logique, vitesse d'exécution",
+      "colors": ["#F7D02C", "#FFCB05", "#FFF9C4", "#E8B400"],
+      "glowInner": "rgba(255, 203, 5, 0.45)",
+      "glowOuter": "rgba(232, 180, 0, 0.12)",
+      "motion": "spark"
+    },
+    {
+      "id": "water",
+      "name": "Water",
+      "aspect": "Data & flux — APIs REST, SQL/NoSQL, streaming, circulation des données",
+      "colors": ["#4a9fd4", "#7ec8e8", "#a8dff5", "#2d7aaa"],
+      "glowInner": "rgba(74, 159, 212, 0.24)",
+      "glowOuter": "rgba(30, 80, 120, 0.06)",
+      "motion": "flow"
+    },
+    {
+      "id": "fire",
+      "name": "Fire",
+      "aspect": "Produit & UI — frontend, créativité, expérience utilisateur, intensité",
+      "colors": ["#ff6b35", "#ffb347", "#ff9933", "#ffe566"],
+      "glowInner": "rgba(255, 120, 40, 0.3)",
+      "glowOuter": "rgba(200, 60, 0, 0.08)",
+      "motion": "rise"
+    },
+    {
+      "id": "air",
+      "name": "Air",
+      "aspect": "Architecture & abstraction — patterns, MVC, hexagonal, méthodo, design logiciel",
+      "colors": ["#c8e6ff", "#e8f4ff", "#ffffff", "#a8d4f0"],
+      "glowInner": "rgba(200, 230, 255, 0.18)",
+      "glowOuter": "rgba(100, 150, 200, 0.04)",
+      "motion": "drift"
+    }
+  ]
+}

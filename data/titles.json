@@ -1,0 +1,46 @@
+{
+  "titles": [
+    {
+      "id": 1,
+      "name": "Maître des Deux Royaumes",
+      "namePro": "Développeur full stack (front + back)",
+      "description": "Quête accomplie : tu règnes sur le royaume du client et celui du serveur.",
+      "concepts": [1, 33, 2, 7, 8, 9, 10, 11]
+    },
+    {
+      "id": 2,
+      "name": "Gardien de Wynsure",
+      "namePro": "Ingénieur plateforme Wynsure (Wyde, 4 ans)",
+      "description": "Titre de vétéran : quatre campagnes sur la forteresse Wynsure.",
+      "concepts": [15, 12, 18, 30, 24, 29, 27]
+    },
+    {
+      "id": 3,
+      "name": "Invocateur Angular",
+      "namePro": "Angular en production (v14 à v20)",
+      "description": "Rang obtenu : les composants v14 à v20 répondent à ton appel.",
+      "concepts": [7, 8, 23]
+    },
+    {
+      "id": 4,
+      "name": "Canalisateur de Flux",
+      "namePro": "Back-end Node, APIs REST & MongoDB",
+      "description": "Pouvoir débloqué : tu ouvres les portails REST et diriges les rivières de données.",
+      "concepts": [9, 10, 11, 14]
+    },
+    {
+      "id": 5,
+      "name": "Oracle du Code",
+      "namePro": "Développement assisté par IA (LLM)",
+      "description": "Prestige rare : les esprits LLM éclairent ta forge de code.",
+      "concepts": [22, 2, 17]
+    },
+    {
+      "id": 6,
+      "name": "Paladin de la Qualité",
+      "namePro": "Qualité logicielle & méthode Agile",
+      "description": "Serment scellé : Agile, TDD et E2E sont tes armes contre le chaos.",
+      "concepts": [20, 32, 21, 3]
+    }
+  ]
+}
